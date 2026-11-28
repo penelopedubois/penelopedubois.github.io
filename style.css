@@ -216,8 +216,8 @@ a:hover {
 }
 
 #navigation a:link,
-a:visited,
-a:active {
+#navigation a:visited,
+#navigation a:active {
   font: 12px monospace;
   text-transform: uppercase;
   line-height: 20px;
